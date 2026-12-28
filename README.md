@@ -131,6 +131,7 @@ If you notice any mistakes in the descriptions on websites, please open an issue
 | 102   |   <a href='https://jenkov.com'> jenkov.com  </a>     | Jenkov.com Tech and Media Labs - Resources for Developers, IT Architects and Technopreneurs.
 | 103   |   <a href='https://labex.io/linuxjourney'> labex.io/linuxjourney  </a>     |  Learn Linux the Linux-fu way, for free.
 | 104   | <a href='https://csvistool.com'> The CS 1332 Visualization Tool  </a>     |  This tool is designed to help you visualize and understand the data structures and algorithms covered in Georgia Tech's CS 1332 course. It is based on the Data Structures Visualizations website created by David Galles.
+| 105   |   <a href='https://packetspan.com'> PacketSpan  </a>     |  Learn computer networking by doing it. A free CCNA course with 49 lessons and 58 hands-on labs in a network simulator that runs in the browser: connect routers, switches and PCs, type Cisco-style commands, and follow every packet step by step. In English and Persian.
 
 <h4 id="ProgrammingPracticeWebsitesId">Programming Practice</h4>
 
